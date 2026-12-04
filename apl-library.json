@@ -1,0 +1,20 @@
+{
+  "name": "logbook",
+  "package": "Logbook",
+  "version": "1.0.0",
+  "title": "مكتبة logbook — مكتبة logbook للغة APL للغة APL",
+  "description": "مكتبة logbook للغة APL. كلمات عربية للغة APL تلف حزمة logbook.",
+  "entry": "logbook_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Logbook"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "logbook"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-logbook"
+}
